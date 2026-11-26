@@ -2,6 +2,8 @@
 
 
 
+
+
 Repositório didático para apresentar, em uma única aplicação, três ideias que se conectam:
 
 1. uma API HTTP escrita em Python;
