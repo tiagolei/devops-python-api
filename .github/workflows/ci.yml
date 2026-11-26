@@ -228,7 +228,7 @@ jobs:
 
       - name: Atualizar container na EC2
         env:
-          EC2_HOST: ${{ secrets.EC2_HOST }}
+          EC2_HOST: ${{ vars.EC2_HOST }}
           EC2_USER: ${{ vars.EC2_USER }}
           IMAGE_URI: ${{ needs.publish-ecr.outputs.image }}
         run: |
